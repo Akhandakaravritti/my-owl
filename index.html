@@ -3,52 +3,347 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CV / Resume</title>
+  <title>Anulesh's Career & Job Dashboard</title>
   <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --border: #334155;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #1a1a1a;
-      color: #f5f5f5;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
-      height: 100vh;
     }
     header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      padding: 0.75rem 1.25rem;
-      background: #242424;
-      border-bottom: 1px solid #333;
+      gap: 1rem;
     }
-    header h1 { font-size: 1rem; font-weight: 600; }
-    .btn {
-      display: inline-block;
-      padding: 0.4rem 0.9rem;
-      background: #2563eb;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 6px;
+    .brand h1 { font-size: 1.2rem; font-weight: 700; }
+    .brand p { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tab-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      cursor: pointer;
       font-size: 0.875rem;
       font-weight: 500;
     }
-    .btn:hover { background: #1d4ed8; }
-    iframe {
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
       flex: 1;
+      max-width: 1100px;
       width: 100%;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    input, select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    input[type="text"] { flex: 1; min-width: 220px; }
+    .stats {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .card h2 { font-size: 1rem; font-weight: 600; line-height: 1.3; }
+    .score {
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .meta { font-size: 0.82rem; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .tag {
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.72rem;
+      padding: 0.18rem 0.5rem;
+      border-radius: 6px;
+    }
+    .actions {
+      margin-top: auto;
+      padding-top: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.4rem 0.8rem;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 500;
       border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .btn-ghost.saved { color: var(--amber); border-color: var(--amber); }
+    .btn-ghost.applied { color: var(--green); border-color: var(--green); }
+    .hidden { display: none !important; }
+    iframe {
+      width: 100%;
+      height: 78vh;
+      border: 1px solid var(--border);
+      border-radius: 10px;
       background: #fff;
     }
+    .pref-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .pref-box h3 { font-size: 0.95rem; margin-bottom: 0.35rem; }
   </style>
 </head>
 <body>
   <header>
-    <h1>Resume / CV</h1>
-    <a class="btn" href="resume.pdf" download>Download PDF</a>
+    <div class="brand">
+      <h1>Anulesh's Career Dashboard</h1>
+      <p>Daily personalized job feed • AI &amp; Engineering Leadership • Resume</p>
+    </div>
+    <nav>
+      <button class="tab-btn active" data-tab="feed">Daily Jobs</button>
+      <button class="tab-btn" data-tab="saved">Saved &amp; Applied</button>
+      <button class="tab-btn" data-tab="resume">My Resume</button>
+      <button class="tab-btn" data-tab="prefs">Preferences</button>
+    </nav>
   </header>
-  <iframe src="resume.pdf" title="Resume PDF">
-    <p>Your browser does not support PDFs. <a href="resume.pdf">Download the PDF</a>.</p>
-  </iframe>
+
+  <main>
+    <section id="tab-feed">
+      <div class="controls">
+        <input type="text" id="search" placeholder="Search role, company, skill..." />
+        <select id="sourceFilter">
+          <option value="all">All Sources</option>
+        </select>
+        <select id="minScore">
+          <option value="0">Any Match</option>
+          <option value="50" selected>50%+ Match</option>
+          <option value="70">70%+ Match</option>
+        </select>
+      </div>
+      <div class="stats" id="stats">Loading jobs...</div>
+      <div class="grid" id="jobGrid"></div>
+    </section>
+
+    <section id="tab-saved" class="hidden">
+      <div class="stats" id="savedStats"></div>
+      <div class="grid" id="savedGrid"></div>
+    </section>
+
+    <section id="tab-resume" class="hidden">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <h2>Resume / CV</h2>
+        <a class="btn" href="resume.pdf" download>Download PDF</a>
+      </div>
+      <iframe src="resume.pdf" title="Resume PDF"></iframe>
+    </section>
+
+    <section id="tab-prefs" class="hidden">
+      <div class="pref-box">
+        <div>
+          <h3>Target Roles</h3>
+          <p class="meta" id="prefRoles"></p>
+        </div>
+        <div>
+          <h3>Core Skills</h3>
+          <p class="meta" id="prefSkills"></p>
+        </div>
+        <div>
+          <h3>Preferred Locations</h3>
+          <p class="meta" id="prefLocations"></p>
+        </div>
+        <p class="meta">Edit <code>data/preferences.json</code> in the repo to update daily matching &amp; scoring.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const STORAGE_KEY = "my_owl_job_status_v1";
+    let allJobs = [];
+    let statusMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        ["feed", "saved", "resume", "prefs"].forEach(t => {
+          document.getElementById("tab-" + t).classList.toggle("hidden", t !== btn.dataset.tab);
+        });
+        if (btn.dataset.tab === "saved") renderSaved();
+      });
+    });
+
+    function setStatus(id, status) {
+      if (statusMap[id] === status) delete statusMap[id];
+      else statusMap[id] = status;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(statusMap));
+      renderFeed();
+      renderSaved();
+    }
+
+    function jobCard(job) {
+      const st = statusMap[job.id] || "";
+      const tags = (job.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+      return `
+        <article class="card">
+          <div class="card-top">
+            <h2>${job.title}</h2>
+            <span class="score">${job.match_score || 0}% match</span>
+          </div>
+          <div class="meta">${job.company} • ${job.location} • <strong>${job.source}</strong></div>
+          <div class="tags">${tags}</div>
+          <div class="actions">
+            <div style="display:flex;gap:0.4rem;">
+              <button class="btn btn-ghost ${st === 'saved' ? 'saved' : ''}" onclick="setStatus('${job.id}','saved')">${st === 'saved' ? 'Saved' : 'Save'}</button>
+              <button class="btn btn-ghost ${st === 'applied' ? 'applied' : ''}" onclick="setStatus('${job.id}','applied')">${st === 'applied' ? 'Applied' : 'Mark Applied'}</button>
+            </div>
+            <a class="btn" href="${job.url}" target="_blank" rel="noopener">Apply ↗</a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderFeed() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const src = document.getElementById("sourceFilter").value;
+      const minScore = Number(document.getElementById("minScore").value);
+
+      const filtered = allJobs.filter(j => {
+        if ((j.match_score || 0) < minScore) return false;
+        if (src !== "all" && j.source !== src) return false;
+        if (q) {
+          const hay = `${j.title} ${j.company} ${j.location} ${(j.tags || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("stats").textContent = `Showing ${filtered.length} of ${allJobs.length} jobs`;
+      document.getElementById("jobGrid").innerHTML = filtered.length
+        ? filtered.map(jobCard).join("")
+        : `<p class="meta">No matching jobs found. Try lowering the match filter.</p>`;
+    }
+
+    function renderSaved() {
+      const saved = allJobs.filter(j => statusMap[j.id]);
+      document.getElementById("savedStats").textContent = `${saved.length} saved or applied jobs`;
+      document.getElementById("savedGrid").innerHTML = saved.length
+        ? saved.map(jobCard).join("")
+        : `<p class="meta">No saved or applied jobs yet.</p>`;
+    }
+
+    async function init() {
+      try {
+        const [jobsRes, prefsRes] = await Promise.all([
+          fetch("data/jobs.json"),
+          fetch("data/preferences.json")
+        ]);
+        const jobsData = await jobsRes.json();
+        const prefsData = await prefsRes.json();
+        allJobs = jobsData.jobs || [];
+
+        const sources = [...new Set(allJobs.map(j => j.source))];
+        const sel = document.getElementById("sourceFilter");
+        sources.forEach(s => {
+          const opt = document.createElement("option");
+          opt.value = s;
+          opt.textContent = s;
+          sel.appendChild(opt);
+        });
+
+        document.getElementById("prefRoles").textContent = (prefsData.target_roles || []).join(", ");
+        document.getElementById("prefSkills").textContent = (prefsData.skills || []).join(", ");
+        document.getElementById("prefLocations").textContent = (prefsData.locations || []).join(", ");
+
+        renderFeed();
+      } catch (e) {
+        document.getElementById("stats").textContent = "Failed to load jobs.json";
+      }
+    }
+
+    ["search", "sourceFilter", "minScore"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderFeed);
+      document.getElementById(id).addEventListener("change", renderFeed);
+    });
+
+    init();
+  </script>
 </body>
 </html>
