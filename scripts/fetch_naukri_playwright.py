@@ -90,7 +90,25 @@ def fetch_naukri_playwright(prefs: dict, limit: int = 25) -> dict:
                     "description": "",
                 })
 
-            # 2. Fetch Recruiter NVites / Inbox
+            # 2. Fetch Recruiter NVites & Job Alerts (Recommended Jobs)
+            page.goto("https://www.naukri.com/mnjuser/recommendedjobs", wait_until="domcontentloaded", timeout=25000)
+            page.wait_for_timeout(3000)
+            alert_cards = page.query_selector_all("article.jobTuple, div.srp-jobtuple-wrapper, div.jobTupleHeader")
+            for idx, card in enumerate(alert_cards[:15]):
+                title_el = card.query_selector("a.title")
+                company_el = card.query_selector("a.comp-name, a.subTitle")
+                if not title_el:
+                    continue
+                href = title_el.get_attribute("href") or ""
+                result["invites"].append({
+                    "id": f"naukri-alert-{idx}-{hash(href) & 0xFFFF}",
+                    "role": title_el.inner_text().strip(),
+                    "company": company_el.inner_text().strip() if company_el else "Naukri Alert",
+                    "source": "Naukri Alert",
+                    "url": href if href.startswith("http") else f"https://www.naukri.com{href}",
+                })
+
+            # 3. Fetch Recruiter Inbox Conversations
             page.goto("https://www.naukri.com/mnjuser/inbox", wait_until="domcontentloaded", timeout=25000)
             page.wait_for_timeout(3000)
             inbox_items = page.query_selector_all("div.inbox-item, div.mail-row, li.msg-item")
