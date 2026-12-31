@@ -12,6 +12,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from fetch_email_alerts import fetch_email_alerts
 from fetch_naukri_playwright import fetch_naukri_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -232,9 +233,11 @@ def fetch_naukri_api(prefs: dict, limit: int = 25) -> list[dict]:
 def main() -> None:
     prefs = load_preferences()
     pw_data = fetch_naukri_playwright(prefs)
+    email_data = fetch_email_alerts()
 
     raw_jobs = (
         pw_data.get("jobs", [])
+        + email_data.get("jobs", [])
         + fetch_naukri_api(prefs)
         + fetch_remotive()
         + fetch_himalayas()
@@ -262,8 +265,8 @@ def main() -> None:
         "total": len(scored),
         "remote_count": sum(1 for j in scored if j.get("is_remote")),
         "jobs": scored,
-        "invites": pw_data.get("invites", []),
-        "conversations": pw_data.get("conversations", []),
+        "invites": pw_data.get("invites", []) + email_data.get("invites", []),
+        "conversations": pw_data.get("conversations", []) + email_data.get("conversations", []),
     }
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(OUT_PATH, "w", encoding="utf-8") as f:

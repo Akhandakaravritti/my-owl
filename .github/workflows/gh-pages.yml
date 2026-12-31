@@ -38,6 +38,9 @@ jobs:
           NAUKRI_COOKIE: ${{ secrets.NAUKRI_COOKIE }}
           NAUKRI_EMAIL: ${{ secrets.NAUKRI_EMAIL }}
           NAUKRI_PASSWORD: ${{ secrets.NAUKRI_PASSWORD }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_IMAP_HOST: ${{ secrets.EMAIL_IMAP_HOST }}
         run: python3 scripts/fetch_jobs.py
 
       - name: Install Tectonic

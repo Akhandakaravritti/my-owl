@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:47:59.796025+00:00",
-  "total": 98,
-  "remote_count": 79,
+  "updated_at": "2026-12-31T07:59:30.113332+00:00",
+  "total": 96,
+  "remote_count": 74,
   "jobs": [
     {
       "id": "remotive-2069746",
@@ -24,21 +24,60 @@
       "match_score": 80
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/patronus-ai/jobs/expert-manager-contract-remote",
-      "title": "Expert Manager (Contract, Remote)",
-      "company": "Patronus AI",
+      "id": "himalayas-https://himalayas.app/companies/accenture/jobs/agentic-decision-intelligence-manager",
+      "title": "Agentic Decision Intelligence Manager",
+      "company": "Accenture",
       "location": "United States",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/patronus-ai/jobs/expert-manager-contract-remote?utm_source=api",
+      "url": "https://himalayas.app/companies/accenture/jobs/agentic-decision-intelligence-manager?utm_source=api",
       "tags": [
-        "Expert-Manager",
-        "Operations-Manager",
-        "Expert-Network-Management",
-        "Community-Operations-Manager"
+        "Decision-Intelligence-Specialist",
+        "Quantitative-Consultant",
+        "Data-Science-Consultant",
+        "Econometrics-Consultant",
+        "Forecasting-Analyst"
       ],
-      "posted_at": "1798695435",
-      "description": "About Patronus AI Patronus AI is a frontier lab developing simulation research and infrastructure to accelerate progress toward human-aligned AGI.",
+      "posted_at": "1798703034",
+      "description": "About Accenture Accenture helps the world's leading enterprises reinvent by building their digital core and unleashing the power of AI to create value at speed for organizations across industries.",
+      "match_score": 68
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/copeland/jobs/manager-cold-chain-sales",
+      "title": "Manager Cold Chain Sales",
+      "company": "Copeland",
+      "location": "India",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/copeland/jobs/manager-cold-chain-sales?utm_source=api",
+      "tags": [
+        "Sales-Manager",
+        "Cold-Chain-Sales-Manager",
+        "Business-Development-Manager",
+        "Regional-Sales-Manager",
+        "Key-Account-Manager"
+      ],
+      "posted_at": "1798702756",
+      "description": "About Us We are a global climate technologies company engineered for sustainability.",
+      "match_score": 68
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/p1-security/jobs/project-manager-contractor-part-time-french-speaking",
+      "title": "Project Manager (Contractor, part-time) - French-speaking",
+      "company": "P1 Security",
+      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, \u00c5land Islands",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/p1-security/jobs/project-manager-contractor-part-time-french-speaking?utm_source=api",
+      "tags": [
+        "Project-Manager",
+        "Delivery-Coordinator",
+        "Project-Coordinator",
+        "Cyber-Security-Project-Manager",
+        "Telecommunications-Security-Project-Manager"
+      ],
+      "posted_at": "1798701825",
+      "description": "About P1 Security P1 Security is a France-based telecom security specialist, founded in 2011.",
       "match_score": 68
     },
     {
@@ -342,40 +381,37 @@
       "match_score": 55
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/lux-decor-collection/jobs/head-of-tiktok-ecommerce-6810593788",
-      "title": "Head of Tiktok - Ecommerce",
-      "company": "Lux Decor Collection",
-      "location": "Colombia",
-      "source": "Himalayas",
+      "id": "arbeitnow-strategic-account-executive-germany-munich-290282",
+      "title": "Strategic Account Executive - Germany",
+      "company": "Zip",
+      "location": "Remote - Germany",
+      "source": "Arbeitnow",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/lux-decor-collection/jobs/head-of-tiktok-ecommerce-6810593788?utm_source=api",
+      "url": "https://www.arbeitnow.com/jobs/companies/zip/strategic-account-executive-germany-munich-290282",
       "tags": [
-        "Head-Of-ECommerce",
-        "ECommerce-Director",
-        "Social-Commerce-Director",
-        "TikTok-Shop-Manager",
-        "Affiliate-Marketing-Director"
+        "Sales"
       ],
-      "posted_at": "1798695541",
-      "description": "Head of TikTok / TikTok Shop Department: E-commerce / Social Commerce Experience: 10+ Years Industry: E-commerce / Social Commerce Market: United States (US Market Experience Mandatory) Employment Type: Full-Time About the Role We are seeking a highly experienced and results-driven Head of TikTok to",
-      "match_score": 53
+      "posted_at": "1798699215",
+      "description": "<h1><strong>About Zip</strong></h1><p style=\"min-height:1.5em\">Zip is the AI platform for enterprise procurement \u2014 built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to",
+      "match_score": 55
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/amerisourcebergen/jobs/director-corporate-accounts",
-      "title": "Director, Corporate Accounts",
-      "company": "AmerisourceBergen",
-      "location": "United States",
+      "id": "himalayas-https://himalayas.app/companies/city-and-county-healthcare-group-ltd/jobs/business-manager-5780290770",
+      "title": "Business Manager",
+      "company": "City and County Healthcare Group Ltd",
+      "location": "United Kingdom",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/amerisourcebergen/jobs/director-corporate-accounts?utm_source=api",
+      "url": "https://himalayas.app/companies/city-and-county-healthcare-group-ltd/jobs/business-manager-5780290770?utm_source=api",
       "tags": [
-        "Sales-Director",
-        "Corporate-Accounts-Director",
-        "Pharmaceutical-Sales-Director",
-        "Key-Account-Director"
+        "Business-Manager",
+        "Project-Manager",
+        "Business-Operations-Manager",
+        "Internal-Communications-Manager",
+        "Employee-Engagement-Manager"
       ],
-      "posted_at": "1798695207",
-      "description": "Our team members are at the heart of everything we do.",
+      "posted_at": "1798701959",
+      "description": "What you\u2019ll do This is an exciting and varied role that brings together project management, employee engagement, communications, workplace culture and executive-level support.",
       "match_score": 53
     },
     {
@@ -554,66 +590,6 @@
       "match_score": 53
     },
     {
-      "id": "arbeitnow-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
-      "title": "\ud83c\udfaf Senior New Business Manager (m|w|d)\u26a1SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "source": "Arbeitnow",
-      "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-frankfurt-am-main-404045",
-      "tags": [
-        "Remote"
-      ],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW12946943 BCX8\"><span style=\"color:#121317\">Du willst </span><strong><span style=\"color:#121317\">Sales mit Impact</span></strong><span style=\"color:#121317\"> &amp; eine </span><strong><span style=\"color:#121317\">Mission mit Mehrwert</span></strong><span style=\"color:#121317\">?",
-      "match_score": 53
-    },
-    {
-      "id": "arbeitnow-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
-      "title": "\ud83c\udfaf Senior New Business Manager (m|w|d)\u26a1SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "source": "Arbeitnow",
-      "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-koln-41220",
-      "tags": [
-        "Remote"
-      ],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW12946943 BCX8\"><span style=\"color:#121317\">Du willst </span><strong><span style=\"color:#121317\">Sales mit Impact</span></strong><span style=\"color:#121317\"> &amp; eine </span><strong><span style=\"color:#121317\">Mission mit Mehrwert</span></strong><span style=\"color:#121317\">?",
-      "match_score": 53
-    },
-    {
-      "id": "arbeitnow-senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
-      "title": "\ud83c\udfaf Senior New Business Manager (m|w|d)\u26a1SaaS & IoT |  100 % Remote Deutschland",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "source": "Arbeitnow",
-      "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-stuttgart-146902",
-      "tags": [
-        "Remote"
-      ],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW12946943 BCX8\"><span style=\"color:#121317\">Du willst </span><strong><span style=\"color:#121317\">Sales mit Impact</span></strong><span style=\"color:#121317\"> &amp; eine </span><strong><span style=\"color:#121317\">Mission mit Mehrwert</span></strong><span style=\"color:#121317\">?",
-      "match_score": 53
-    },
-    {
-      "id": "arbeitnow-remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
-      "title": "\ud83c\udfaf Senior New Business Manager (m|w|d)\u26a1SaaS & IoT",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "source": "Arbeitnow",
-      "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-senior-new-business-manager-mwdsaas-iot-mannheim-86959",
-      "tags": [
-        "Remote"
-      ],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW12946943 BCX8\"><span style=\"color:#121317\">Du willst </span><strong><span style=\"color:#121317\">Sales mit Impact</span></strong><span style=\"color:#121317\"> &amp; eine </span><strong><span style=\"color:#121317\">Mission mit Mehrwert</span></strong><span style=\"color:#121317\">?",
-      "match_score": 53
-    },
-    {
       "id": "remotive-2091220",
       "title": "Relentlessly Curious Payments Operations Specialist",
       "company": "YNAB",
@@ -654,111 +630,133 @@
       "match_score": 50
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/booming-games/jobs/game-producer-5589589219",
-      "title": "Game Producer",
-      "company": "Booming Games",
-      "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, \u00c5land Islands",
+      "id": "himalayas-https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-maltese",
+      "title": "AI Data Specialist - Maltese",
+      "company": "RWS Group",
+      "location": "Australia, Belgium, Germany, Italy, Malta, United Kingdom, United States",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/booming-games/jobs/game-producer-5589589219?utm_source=api",
+      "url": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-maltese?utm_source=api",
       "tags": [
-        "Game-Producer",
-        "Product-Producer",
-        "Online-Gaming-Producer"
+        "AI-Data-Specialist",
+        "Data-Annotator",
+        "Data-Evaluation-Specialist",
+        "Data-Labeler",
+        "AI-Training-Data-Specialist"
       ],
-      "posted_at": "1798695761",
-      "description": "About the role Reporting to the Director of Games, the Game Producer will take ownership of the development of online slot games from initial concept through to release, delivering innovative, high-quality products that provide an outstanding player experience.",
+      "posted_at": "1798702947",
+      "description": "We are looking for AI Data Specialists to support the improvement of AI-generated content in Maltese.",
       "match_score": 50
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/evb/jobs/general-counsel",
-      "title": "General Counsel",
-      "company": "EVB",
-      "location": "United States",
+      "id": "himalayas-https://himalayas.app/companies/marketfully/jobs/ai-first-statistician-predictive-analytics-contract-6124365036",
+      "title": "AI-First Statistician, Predictive Analytics (Contract)",
+      "company": "MarketFully",
+      "location": "Argentina",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/evb/jobs/general-counsel?utm_source=api",
+      "url": "https://himalayas.app/companies/marketfully/jobs/ai-first-statistician-predictive-analytics-contract-6124365036?utm_source=api",
       "tags": [
-        "General-Counsel",
-        "Corporate-Counsel",
-        "Technology-Counsel",
-        "Commercial-Counsel",
-        "Operations-Counsel"
+        "Statistician",
+        "Econometrician",
+        "Quantitative-Analyst",
+        "Data-Scientist",
+        "Marketing-Science-Consultant"
       ],
-      "posted_at": "1798695565",
-      "description": "\u2022 Role Title: General Counsel \u2022 Role Type: Contractor \u2022 Location: United States, Remote We are seeking seasoned in-house General Counsels for a part-time role at the forefront of legal AI.",
+      "posted_at": "1798702550",
+      "description": "Where: Fully remote When: EST hours plus overlap with Poland hours as needed.",
       "match_score": 50
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-8155754113",
-      "title": "Record POV Videos with Your Phone",
+      "id": "himalayas-https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9495879747",
+      "title": "Record POV videos at home, flexible schedule",
       "company": "Mindrift",
-      "location": "Kiribati",
+      "location": "Croatia",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-8155754113?utm_source=api",
+      "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-at-home-flexible-schedule-9495879747?utm_source=api",
       "tags": [
-        "Freelance-Videographer",
         "AI-Data-Collector",
-        "Video-Content-Creator",
-        "AI-Training-Data-Annotator"
+        "Data-Annotator",
+        "AI-Training-Data-Specialist",
+        "Video-Content-Creator"
       ],
-      "posted_at": "1798695556",
+      "posted_at": "1798702432",
       "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
       "match_score": 50
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/aday/jobs/charge-de-veille-medias-f-h-cdd-week-end-3-jours-semaine",
-      "title": "Charg\u00e9 de veille m\u00e9dias (F/H) - CDD - Week-end + 3 jours semaine",
-      "company": "Aday",
-      "location": "France",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/aday/jobs/charge-de-veille-medias-f-h-cdd-week-end-3-jours-semaine?utm_source=api",
-      "tags": [
-        "Media-Monitoring-Specialist",
-        "Media-Intelligence-Analyst",
-        "Media-Research-Analyst"
-      ],
-      "posted_at": "1798695546",
-      "description": "Temps Plein - CDD (Remplacement temporaire) Samedi au Mercredi de 6h \u00e0 11h - T\u00e9l\u00e9travail possible R\u00e9mun\u00e9ration : 1.",
-      "match_score": 50
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/mindex/jobs/data-engineer-remote",
-      "title": "Data Engineer - Remote",
-      "company": "Mindex",
-      "location": "United States",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/mindex/jobs/data-engineer-remote?utm_source=api",
-      "tags": [
-        "Data-Engineer",
-        "ETL-Engineer",
-        "Data-Pipeline-Engineer",
-        "Cloud-Data-Engineer",
-        "Data-Migration-Engineer"
-      ],
-      "posted_at": "1798695432",
-      "description": "Mindex is looking for Data Engineers to join a focused migration team moving Informatica pipelines into Maia (Matillion) and Snowflake.",
-      "match_score": 50
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/ilm-group/jobs/analista-contabil-pleno-criptoativos",
-      "title": "Analista Cont\u00e1bil Pleno (Criptoativos)",
-      "company": "ILM Group",
+      "id": "himalayas-https://himalayas.app/companies/sensedia/jobs/java-developer-pleno-14294",
+      "title": "Java Developer | Pleno (14294)",
+      "company": "Sensedia",
       "location": "Brazil",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/ilm-group/jobs/analista-contabil-pleno-criptoativos?utm_source=api",
+      "url": "https://himalayas.app/companies/sensedia/jobs/java-developer-pleno-14294?utm_source=api",
       "tags": [
-        "Contador",
-        "Analista-Cont\u00e1bil",
-        "Analista-Cont\u00e1bil-de-Criptoativos",
-        "Analista-de-Fechamento-Cont\u00e1bil"
+        "Java-Developer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "API-Developer",
+        "Cloud-Engineer"
       ],
-      "posted_at": "1798695195",
-      "description": "Fa\u00e7a parte de um time e empresa que incentiva o seu desenvolvimento e oferece uma oportunidade \u00fanica de atuar com clientes globais!",
+      "posted_at": "1798702239",
+      "description": "Vaga 100% remota Aqui a gente conecta o mundo Sensedia \u00e9 uma multinacional brasileira provedora de plataforma de gerenciamento de APIs, governan\u00e7a de agentes e solu\u00e7\u00f5es de integra\u00e7\u00e3o, al\u00e9m de servi\u00e7os profissionais.",
+      "match_score": 50
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/new-york-life-insurance-co/jobs/senior-representative-dedicated-customer-service-advocate",
+      "title": "Senior Representative, Dedicated Customer Service Advocate",
+      "company": "New York Life Insurance Co",
+      "location": "United States",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/new-york-life-insurance-co/jobs/senior-representative-dedicated-customer-service-advocate?utm_source=api",
+      "tags": [
+        "Customer-Service",
+        "Customer-Service-Advocate",
+        "Insurance-Service-Representative",
+        "Benefits-Support-Specialist",
+        "Claims-Support-Specialist"
+      ],
+      "posted_at": "1798702224",
+      "description": "Location Designation: Fully Remote Group Benefit Solutions delivers comprehensive insurance and absence management solutions for mid-sized and large companies.",
+      "match_score": 50
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3113526899",
+      "title": "Record POV Videos with Your Phone",
+      "company": "Mindrift",
+      "location": "Honduras",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-3113526899?utm_source=api",
+      "tags": [
+        "Video-Content-Creator",
+        "UGC-Creator",
+        "Data-Annotator",
+        "AI-Data-Collector"
+      ],
+      "posted_at": "1798702181",
+      "description": "Earn $5 per accepted hour of video by recording everyday activities from your own point of view.",
+      "match_score": 50
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/lux-decor-collection/jobs/amazon-graphic-designer-sr-graphic-designer",
+      "title": "Amazon Graphic Designer/Sr. Graphic Designer",
+      "company": "Lux Decor Collection",
+      "location": "Argentina",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/lux-decor-collection/jobs/amazon-graphic-designer-sr-graphic-designer?utm_source=api",
+      "tags": [
+        "Graphic-Designer",
+        "Amazon-Product-Designer",
+        "E-Commerce-Designer",
+        "Visual-Content-Designer"
+      ],
+      "posted_at": "1798702111",
+      "description": "Conceptualize and produce high-quality amazon graphic designs including infographics, product listing images of amazon, main images, A+ content of Amazon, storefronts, insert cards, and packaging for Amazon.",
       "match_score": 50
     },
     {
@@ -857,34 +855,18 @@
       "match_score": 50
     },
     {
-      "id": "arbeitnow-remote-vp-of-global-channels-375622",
-      "title": "VP of Global Channels",
-      "company": "Artemis",
-      "location": "Remote",
+      "id": "arbeitnow-praktikum-strategy-und-ma-stuttgart-306128",
+      "title": "Praktikum Strategy und M&A (m/w/d)",
+      "company": "Flip GmbH",
+      "location": "Stuttgart & Remote",
       "source": "Arbeitnow",
       "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-vp-of-global-channels-375622",
+      "url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128",
       "tags": [
-        "GTM"
+        "General"
       ],
-      "posted_at": "1798677614",
-      "description": "<p style=\"min-height:1.5em\">Artemis is building the future of AI-driven cybersecurity, helping companies defend themselves effectively in an era where AI is fighting AI on the cyber battlefield.</p><p style=\"min-height:1.5em\">Our platform brings a new approach to the $100B security operations market",
-      "match_score": 50
-    },
-    {
-      "id": "arbeitnow-remote-forward-deployed-ai-engineer-koln-288044",
-      "title": "Forward Deployed AI Engineer (m/w/d)",
-      "company": "ANGEHEUERT GmbH",
-      "location": "Homeoffice",
-      "source": "Arbeitnow",
-      "is_remote": true,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
-      "tags": [
-        "IT",
-        "Remote"
-      ],
-      "posted_at": "1798677093",
-      "description": "<p>Du m\u00f6chtest als<strong> Forward Deployed AI Engineer</strong> k\u00fcnstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung f\u00fcr moderne KI-Technologien mit technischer Expertise und Freude an der",
+      "posted_at": "1798699216",
+      "description": "<h2>Empowe every Employee</h2><p style=\"min-height:1.5em\">KI hat ver\u00e4ndert, wie B\u00fcroangestellte arbeiten. Bei den <strong>80 % der weltweiten Belegschaft</strong>, die nicht am Schreibtisch sitzen, ist sie bisher kaum angekommen. <strong>Flip AI \u00e4ndert das.</strong></p><p style=\"min-height:1.5em\">Fl",
       "match_score": 50
     },
     {
@@ -905,6 +887,24 @@
       ],
       "posted_at": "2026-11-29T18:56:57",
       "description": "<p dir=\"ltr\" style=\"line-height: 1.3800000000000001; margin-top: 12pt; margin-bottom: 12pt;\"><span style=\"color: #000000; background-color: transparent; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;\">We\u2019re looking ",
+      "match_score": 40
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/harbor-compliance/jobs/senior-software-engineer-5965376573",
+      "title": "Senior Software Engineer",
+      "company": "Harbor Compliance",
+      "location": "Czechia",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/harbor-compliance/jobs/senior-software-engineer-5965376573?utm_source=api",
+      "tags": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Full-Stack-Engineer"
+      ],
+      "posted_at": "1798702819",
+      "description": "\ud83c\udfc6 Great Place to Work\u00ae Certified | USA Harbor Compliance is a leading technology platform for entity compliance, helping more than 80,000 businesses and nonprofits manage licensing, tax registration, and legal entity requirements nationwide.",
       "match_score": 40
     },
     {
@@ -997,199 +997,126 @@
       "match_score": 35
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/boring-stuff/jobs/senior-associate-accounting-operations",
-      "title": "Senior Associate, Accounting & Operations",
-      "company": "Boring Stuff",
-      "location": "United States",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/boring-stuff/jobs/senior-associate-accounting-operations?utm_source=api",
-      "tags": [
-        "Accounting-Associate",
-        "Operations-Associate",
-        "Bookkeeper",
-        "Accounts-Payable-Specialist",
-        "Payroll-Specialist"
-      ],
-      "posted_at": "1798695636",
-      "description": "About Boring Stuff We\u2019re a back-office partner for creators and creator-led companies \u2014 from solopreneurs to multi-entity production companies.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/wsp-africa/jobs/senior-transmission-line-engineer-southeast-remote",
-      "title": "Senior Transmission Line Engineer (Southeast) - Remote",
-      "company": "WSP Africa",
-      "location": "United States",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/wsp-africa/jobs/senior-transmission-line-engineer-southeast-remote?utm_source=api",
-      "tags": [
-        "Transmission-Line-Engineer",
-        "Electrical-Engineer",
-        "Power-Systems-Engineer",
-        "Project-Engineer"
-      ],
-      "posted_at": "1798695621",
-      "description": "WSP is seeking a Senior Transmission Line Engineer to join our Power Delivery Team.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/quantify-specialty-care/jobs/business-systems-analyst-ux-wireframing",
-      "title": "Business Systems Analyst - UX & Wireframing",
-      "company": "Quantify Specialty Care",
-      "location": "United States",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/quantify-specialty-care/jobs/business-systems-analyst-ux-wireframing?utm_source=api",
-      "tags": [
-        "Business-Systems-Analyst",
-        "Business-Analyst",
-        "UX-Analyst",
-        "Systems-Analyst",
-        "Product-Analyst"
-      ],
-      "posted_at": "1798695560",
-      "description": "Quantify Specialty Care (QSC) is built and run by physicians, nurse practitioners, nurses, pharmacists, dietitians, and counselors.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/innisfree-m-a-incorporated/jobs/shareholder-engagement-specialist-fully-remote",
-      "title": "Shareholder Engagement Specialist FULLY REMOTE",
-      "company": "Innisfree M&A Incorporated",
-      "location": "United States",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/innisfree-m-a-incorporated/jobs/shareholder-engagement-specialist-fully-remote?utm_source=api",
-      "tags": [
-        "Shareholder-Engagement-Specialist",
-        "Senior-Investor-Relations-Specialist",
-        "Shareowner-Services-Specialist",
-        "Customer-Service"
-      ],
-      "posted_at": "1798695559",
-      "description": "Innisfree M&A, Incorporated is accepting resumes for a REMOTE position as a Shareholder Engagement Specialist.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/beyondtrust/jobs/vp-solutions-engineering",
-      "title": "VP, Solutions Engineering",
-      "company": "BeyondTrust",
+      "id": "himalayas-https://himalayas.app/companies/global-payments/jobs/telemarketing-executive-remote",
+      "title": "Telemarketing Executive - Remote",
+      "company": "Global Payments",
       "location": "United Kingdom",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/beyondtrust/jobs/vp-solutions-engineering?utm_source=api",
+      "url": "https://himalayas.app/companies/global-payments/jobs/telemarketing-executive-remote?utm_source=api",
       "tags": [
-        "VP-Of-Solutions-Engineering",
-        "Solutions-Engineering-Executive",
-        "Head-of-Solutions-Engineering",
-        "Sales-Engineering-Director"
+        "Telemarketer",
+        "Sales",
+        "Outbound-Sales-Representative",
+        "Business-Development-Representative"
       ],
-      "posted_at": "1798695546",
-      "description": "BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.",
+      "posted_at": "1798702806",
+      "description": "Ready to take your career global?  Make your mark at one of the biggest names in payments.",
       "match_score": 35
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/shore360/jobs/payroll-officer",
-      "title": "Payroll Officer",
-      "company": "Shore360",
-      "location": "Philippines",
+      "id": "himalayas-https://himalayas.app/companies/convergent-research/jobs/contracts-and-governance-coordinator",
+      "title": "Contracts and Governance Coordinator",
+      "company": "Convergent Research",
+      "location": "United States",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/shore360/jobs/payroll-officer?utm_source=api",
+      "url": "https://himalayas.app/companies/convergent-research/jobs/contracts-and-governance-coordinator?utm_source=api",
       "tags": [
-        "Payroll-Officer",
-        "Payroll-Specialist",
-        "Payroll-Administrator"
+        "Contracts-and-Governance-Coordinator",
+        "Legal-Operations-Coordinator",
+        "Governance-Coordinator",
+        "Contract-Administrator"
       ],
-      "posted_at": "1798695538",
-      "description": "About Shore360 Shore360 is a 100% Australian-owned BPO firm based in the Philippines, providing customized staffing and administrative support for international companies, handling recruitment, HR, IT, and office facilities so clients can focus on core business, offering transparent pricing, dedicat",
+      "posted_at": "1798702756",
+      "description": "Convergent Research is a non-profit science studio best known for pioneering the Focused Research Organization (FRO).",
       "match_score": 35
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/siigo/jobs/practicante-de-administracion-y-comunicaciones-remoto",
-      "title": "Practicante de Administraci\u00f3n y Comunicaciones / Remoto",
-      "company": "Siigo",
-      "location": "Colombia",
+      "id": "himalayas-https://himalayas.app/companies/cu-medicine/jobs/healthcare-customer-service-representative-307885484",
+      "title": "Healthcare Customer Service Representative",
+      "company": "CU Medicine",
+      "location": "United States",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/siigo/jobs/practicante-de-administracion-y-comunicaciones-remoto?utm_source=api",
+      "url": "https://himalayas.app/companies/cu-medicine/jobs/healthcare-customer-service-representative-307885484?utm_source=api",
       "tags": [
-        "Practicante-De-Administraci\u00f3n-Y-Comunicaciones",
-        "Estagi\u00e1rio-Em-Comunica\u00e7\u00e3o",
-        "Administrative-Assistant"
+        "Healthcare-Customer-Service-Representative",
+        "Medical-Billing-Specialist",
+        "Patient-Services-Representative",
+        "Customer-Service"
       ],
-      "posted_at": "1798695434",
-      "description": "\u00a1\u00danete a Siigo y transforma vidas con nosotros!  En Siigo nuestro prop\u00f3sito es transformar la vida de nuestro equipo, contadores y empresarios.",
+      "posted_at": "1798702745",
+      "description": "University of Colorado Medicine (CU Medicine) is the region's largest and most comprehensive multispecialty physician group practice.",
       "match_score": 35
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/moaddel-law-firm-a-p-c/jobs/senior-paralegal-immigration-9307067332",
-      "title": "Senior Paralegal (Immigration)",
-      "company": "Moaddel Law Firm, A.P.C.",
-      "location": "Colombia",
+      "id": "himalayas-https://himalayas.app/companies/e4-health/jobs/outpatient-edits-coder-part-time",
+      "title": "Outpatient Edits Coder - Part Time",
+      "company": "e4.health",
+      "location": "United States",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/moaddel-law-firm-a-p-c/jobs/senior-paralegal-immigration-9307067332?utm_source=api",
+      "url": "https://himalayas.app/companies/e4-health/jobs/outpatient-edits-coder-part-time?utm_source=api",
       "tags": [
-        "Paralegal",
-        "Immigration-Paralegal",
+        "Outpatient-Coder",
+        "Medical-Coder",
+        "Healthcare-Coder"
+      ],
+      "posted_at": "1798702687",
+      "description": "At e4health, we Empower Better Health.  The e4health Team is on a relentless mission to care for those teams who care for others.",
+      "match_score": 35
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/dijital-team-pty-ltd/jobs/l2-support-engineer",
+      "title": "L2 Support Engineer",
+      "company": "Dijital Team Pty Ltd",
+      "location": "Sri Lanka",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/dijital-team-pty-ltd/jobs/l2-support-engineer?utm_source=api",
+      "tags": [
+        "IT-Support-Engineer",
+        "Technical-Support-Engineer",
+        "Systems-Administrator",
+        "Desktop-Support-Specialist"
+      ],
+      "posted_at": "1798702443",
+      "description": "About the Role We are looking for an experienced L2 Support Engineer to join a growing technical team and provide advanced IT support to a diverse portfolio of Australian business clients.",
+      "match_score": 35
+    },
+    {
+      "id": "himalayas-https://himalayas.app/companies/padgett-law-group/jobs/legal-assistant-foreclosure-nj",
+      "title": "Legal Assistant, Foreclosure (NJ)",
+      "company": "Padgett Law Group",
+      "location": "United States",
+      "source": "Himalayas",
+      "is_remote": true,
+      "url": "https://himalayas.app/companies/padgett-law-group/jobs/legal-assistant-foreclosure-nj?utm_source=api",
+      "tags": [
         "Legal-Assistant",
-        "Immigration-Legal-Assistant"
+        "Real-Estate-Legal-Assistant",
+        "Legal-Support-Specialist"
       ],
-      "posted_at": "1798695434",
-      "description": "Who We Are Moaddel Law Firm APC is a high volume Los Angeles based Criminal Defense and Immigration firm.",
+      "posted_at": "1798702201",
+      "description": "Padgett Law Group (PLG) is an elite, full service creditors' rights law firm with practices in Florida, Georgia, Tennessee, Arkansas, Texas, Ohio, Indiana, Pennsylvania, Mississippi, Alabama, New Jersey, Kentucky, South Carolina, North Carolina, Louisiana, and Illinois.",
       "match_score": 35
     },
     {
-      "id": "himalayas-https://himalayas.app/companies/moaddel-law-firm-a-p-c/jobs/senior-paralegal-immigration",
-      "title": "Senior Paralegal (Immigration)",
-      "company": "Moaddel Law Firm, A.P.C.",
-      "location": "Mexico",
+      "id": "himalayas-https://himalayas.app/companies/datacom-com/jobs/analista-de-suporte-tecnico-pre-vendas",
+      "title": "Analista de Suporte T\u00e9cnico Pr\u00e9-Vendas",
+      "company": "Datacom",
+      "location": "Brazil",
       "source": "Himalayas",
       "is_remote": true,
-      "url": "https://himalayas.app/companies/moaddel-law-firm-a-p-c/jobs/senior-paralegal-immigration?utm_source=api",
+      "url": "https://himalayas.app/companies/datacom-com/jobs/analista-de-suporte-tecnico-pre-vendas?utm_source=api",
       "tags": [
-        "Immigration-Paralegal",
-        "Legal-Paralegal",
-        "Immigration-Legal-Assistant",
-        "Legal-Assistant"
+        "Pr\u00e9-Vendas",
+        "Analista-De-Suporte-T\u00e9cnico",
+        "Consultor-De-Vendas"
       ],
-      "posted_at": "1798695432",
-      "description": "Who We Are Moaddel Law Firm APC is a high volume Los Angeles based Criminal Defense and Immigration firm.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/quantify-specialty-care/jobs/senior-data-engineer",
-      "title": "Senior Data Engineer",
-      "company": "Quantify Specialty Care",
-      "location": "India",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/quantify-specialty-care/jobs/senior-data-engineer?utm_source=api",
-      "tags": [
-        "Data-Engineer",
-        "Analytics-Engineer",
-        "Data-Platform-Engineer"
-      ],
-      "posted_at": "1798695405",
-      "description": "Quantify Specialty Care (QSC) is built and run by physicians, nurse practitioners, nurses, pharmacists, dietitians, and counselors.",
-      "match_score": 35
-    },
-    {
-      "id": "himalayas-https://himalayas.app/companies/teleperformance-com/jobs/representante-de-servicio-al-cliente-oferta-desde-casa-en-bogota-bp-impulsa-tu",
-      "title": "Representante de servicio al cliente oferta desde casa en Bogot\u00e1 BP - Impulsa tu",
-      "company": "teleperformance.com",
-      "location": "Colombia",
-      "source": "Himalayas",
-      "is_remote": true,
-      "url": "https://himalayas.app/companies/teleperformance-com/jobs/representante-de-servicio-al-cliente-oferta-desde-casa-en-bogota-bp-impulsa-tu?utm_source=api",
-      "tags": [
-        "Customer-Service",
-        "Customer-Support-Representative",
-        "Client-Services-Representative"
-      ],
-      "posted_at": "1798695367",
-      "description": "En nuestro equipo como representante en servicio al cliente, ser\u00e1s responsable de atender a los usuarios, brind\u00e1ndoles las mejores soluciones y manteniendo un conocimiento constante sobre los servicios o productos del cliente.",
+      "posted_at": "1798701993",
+      "description": "Possu\u00edmos como um dos nossos valores o respeito e a valoriza\u00e7\u00e3o da contribui\u00e7\u00e3o dos colaboradores para o atingimento dos objetivos da empresa, e prezamos pelo bom clima organizacional.",
       "match_score": 35
     },
     {
@@ -1329,6 +1256,36 @@
       "match_score": 53
     },
     {
+      "id": "arbeitnow-manager-forward-deployed-engineering-munich-304030",
+      "title": "Manager, Forward Deployed Engineering - Munich",
+      "company": "OpenAI",
+      "location": "Munich, Germany",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/openai/manager-forward-deployed-engineering-munich-304030",
+      "tags": [
+        "Forward Deployed Engineering"
+      ],
+      "posted_at": "1798699217",
+      "description": "<p style=\"min-height:1.5em\"><strong>About the team</strong><br />OpenAI\u2019s Forward Deployed Engineering (FDE) team partners with our customers to turn research breakthroughs into production systems. We embed with users to solve high-leverage problems, move fast from prototype to deployment, and surfa",
+      "match_score": 48
+    },
+    {
+      "id": "arbeitnow-head-of-product-management-german-speaking-berlin-189598",
+      "title": "Head of Product Management (f/m/x) - German-speaking",
+      "company": "Patronus",
+      "location": "Berlin",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/patronus/head-of-product-management-german-speaking-berlin-189598",
+      "tags": [
+        "Product"
+      ],
+      "posted_at": "1798699216",
+      "description": "<p style=\"min-height:1.5em\"><strong>About Patronus</strong></p><p style=\"min-height:1.5em\">Patronus develops smart emergency call technology that gives seniors greater safety and independence in their daily lives. More than 30,000 people already rely on us. As a Berlin-based healthcare startup backe",
+      "match_score": 48
+    },
+    {
       "id": "arbeitnow-remote-regional-sales-director-public-sector-488732",
       "title": "Regional Sales Director - Public Sector",
       "company": "Illumio",
@@ -1359,6 +1316,36 @@
       "match_score": 48
     },
     {
+      "id": "arbeitnow-senior-project-lead-operations-manager-german-required-berlin-261912",
+      "title": "(Senior) Project Lead / Operations Manager (m/f/d) | German Required",
+      "company": "Yoummday",
+      "location": "Berlin",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-project-lead-operations-manager-german-required-berlin-261912",
+      "tags": [
+        "Operations"
+      ],
+      "posted_at": "1798699216",
+      "description": "<h2><strong>Your Mission</strong></h2><p style=\"min-height:1.5em\">To set up and further develop a customer service project for one of our clients, we are looking for a <strong>(Senior) Project Lead / Operations Manager (m/f/d)</strong> to join our headquarters in Munich or our offices in Berlin or H",
+      "match_score": 33
+    },
+    {
+      "id": "arbeitnow-senior-business-ta-manager-hamburg-49739",
+      "title": "Senior Business TA Manager",
+      "company": "Applike Group",
+      "location": "Hamburg",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/applike-group/senior-business-ta-manager-hamburg-49739",
+      "tags": [
+        "applike group"
+      ],
+      "posted_at": "1798699215",
+      "description": "<p style=\"min-height:1.5em\">At Adjoe, we don\u2019t just \"fill roles\"; we engineer the future of our high-growth portfolio companies. As a Senior Business TA Manager, your mission is to act as a talent engineer for our fastest-growing company, adjoe, in the Americas. You will navigate the landscape to fi",
+      "match_score": 33
+    },
+    {
       "id": "arbeitnow-youtube-projektmanager-cologne-465364",
       "title": "YouTube Projektmanager",
       "company": "Mehlix GmbH",
@@ -1374,30 +1361,34 @@
       "match_score": 33
     },
     {
-      "id": "arbeitnow-senior-partner-manager-saas-iot-tech-munchen-142921",
-      "title": "Senior Partner Manager (m/w/d) SaaS. IoT. Tech.",
-      "company": "ANGEHEUERT GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "id": "arbeitnow-applied-ai-engineer-large-enterprise-munich-112062",
+      "title": "Applied AI Engineer, Large Enterprise",
+      "company": "OpenAI",
+      "location": "Munich, Germany",
       "source": "Arbeitnow",
       "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-partner-manager-saas-iot-tech-munchen-142921",
-      "tags": [],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW25733427 BCX8\">Du willst eine <strong>Schl\u00fcsselrolle mit echtem Impact</strong>?&nbsp;<br>Dann werde zum Wachstumsgestalter f\u00fcr strategische Kunden.&nbsp;</p><p class=\"Paragraph SCXW25733427 BCX8\">Unser Kunde <strong>revolutioniert die Parkinfrastruktur</strong> mit smarter K",
-      "match_score": 33
+      "url": "https://www.arbeitnow.com/jobs/companies/openai/applied-ai-engineer-large-enterprise-munich-112062",
+      "tags": [
+        "Go To Market"
+      ],
+      "posted_at": "1798699217",
+      "description": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI\u2019s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, ",
+      "match_score": 30
     },
     {
-      "id": "arbeitnow-senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
-      "title": "Senior Enterprise Customer Success Manager (m/w/d) in M\u00fcnchen \ud83e\udde9 B2B + IoT",
-      "company": "ANGEHEUERT GmbH",
-      "location": "M\u00fcnchen, Bayern, Deutschland",
+      "id": "arbeitnow-strategy-operations-germany-munich-357600",
+      "title": "Strategy & Operations, Germany",
+      "company": "OpenAI",
+      "location": "Munich, Germany",
       "source": "Arbeitnow",
       "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-enterprise-customer-success-manager-in-munchen-b2b-iot-415899",
-      "tags": [],
-      "posted_at": "1798677094",
-      "description": "<p class=\"Paragraph SCXW25733427 BCX8\">Du willst eine <strong>Schl\u00fcsselrolle mit echtem Impact</strong>?&nbsp;<br>Dann werde zum Wachstumsgestalter f\u00fcr strategische Kunden.&nbsp;</p><p class=\"Paragraph SCXW25733427 BCX8\">Unser Kunde <strong>revolutioniert die Parkinfrastruktur</strong> mit smarter K",
-      "match_score": 33
+      "url": "https://www.arbeitnow.com/jobs/companies/openai/strategy-operations-germany-munich-357600",
+      "tags": [
+        "Strategy & Operations"
+      ],
+      "posted_at": "1798699217",
+      "description": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI\u2019s mission is to build safe artificial general intelligence that benefits all of humanity. Our EMEA organization translates OpenAI\u2019s global mission and strategy into meaningful local impact, working acro",
+      "match_score": 30
     },
     {
       "id": "arbeitnow-senior-enterprise-account-executive-germany-209587",
@@ -1445,51 +1436,6 @@
       "match_score": 30
     },
     {
-      "id": "arbeitnow-technician-aachen-266716",
-      "title": "Technician (f/m/d)",
-      "company": "Black Semiconductor GmbH",
-      "location": "Aachen, Germany",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/technician-aachen-266716",
-      "tags": [
-        "Fab Management"
-      ],
-      "posted_at": "1798677613",
-      "description": "<p style=\"min-height:1.5em\"><strong>The Role</strong></p><p style=\"min-height:1.5em\">Black Semiconductor is seeking a hands-on and flexible Equipment &amp; Process Development Technician to support the installation, qualification, operation, maintenance, process development, and ramp-up of our FabON",
-      "match_score": 30
-    },
-    {
-      "id": "arbeitnow-werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
-      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
-      "company": "Novar Nederland BV",
-      "location": "Berlijn, Berlijn, Duitsland",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
-      "tags": [
-        "Germany"
-      ],
-      "posted_at": "1798677094",
-      "description": "<p class=\"MsoNormal\"><strong>Hybrid:&nbsp;</strong>20 p.W<br><strong>Company</strong>: Novar Germany GmbH<br><strong>Location</strong>: Berlin / Leuchtenbergring</p> <br> <h4>Deine Aufgaben</h4><ul><li><p>Du unterst\u00fctzt uns bei der Recherche und Identifikation potenzieller Standorte f\u00fcr Solar- und S",
-      "match_score": 30
-    },
-    {
-      "id": "arbeitnow-senior-buchhalter-waiblingen-189174",
-      "title": "Senior Buchhalter (m/w/x)",
-      "company": "Rotzinger Group",
-      "location": "Waiblingen, Baden-W\u00fcrttemberg, Deutschland",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-189174",
-      "tags": [
-        "Rotzinger PharmaPack"
-      ],
-      "posted_at": "1798677093",
-      "description": "<p class=\"MsoNormal\" style=\"text-align:justify;\">Zur Verst\u00e4rkung unseres Finanzbereichs suchen wir Dich als erfahrenen <strong>Senior Buchhalter (m/w/d)</strong>, der nicht nur fachlich sicher im Rechnungswesen ist, sondern auch mit einer ausgepr\u00e4gten <strong>Hands-on-Mentalit\u00e4t</strong> aktiv im Ta",
-      "match_score": 30
-    },
-    {
       "id": "arbeitnow-senior-software-engineer-freiburg-im-breisgau-baden-wurttemberg-377238",
       "title": "Senior Software Engineer m/w/d",
       "company": "proalphagroup",
@@ -1503,6 +1449,96 @@
       "posted_at": "1798689316",
       "description": "&lt;p&gt;&lt;img style=&quot;max-width: 100%;&quot; src=&quot;https://5039277.fs1.hubspotusercontent-na1.net/hubfs/5039277/PA-Group/logos/group/100h/png/BW-Logo-RGB-100h.png&quot; alt=&quot;&quot; width=&quot;282&quot;&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;none&quot;&gt;Als Arbeitgeber",
       "match_score": 20
+    },
+    {
+      "id": "arbeitnow-vp-engineering-ongoing-monitoring-berlin-434957",
+      "title": "VP Engineering, Ongoing Monitoring",
+      "company": "tide",
+      "location": "Berlin",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/tide/vp-engineering-ongoing-monitoring-berlin-434957",
+      "tags": [
+        "One Platform"
+      ],
+      "posted_at": "1798700121",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;A&lt;/strong&gt;&lt;strong&gt;BOUT TIDE&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, bu",
+      "match_score": 15
+    },
+    {
+      "id": "arbeitnow-senior-data-engineer-berlin-499360",
+      "title": "(Senior) Data Engineer (m/f/d)",
+      "company": "Yoummday",
+      "location": "Berlin",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-data-engineer-berlin-499360",
+      "tags": [
+        "Research & Development / Engineering"
+      ],
+      "posted_at": "1798699216",
+      "description": "<h3>Your mission</h3><p style=\"min-height:1.5em\">We are looking for a (Senior) Data Engineer (m/f/d) in Berlin with a hybrid work model. You will work closely with the Head of Data Products &amp; Analytics and expert teams to develop innovative solutions and successfully implement our data strategy.",
+      "match_score": 15
+    },
+    {
+      "id": "arbeitnow-vp-marketing-go-to-market-b2b-brand-munich-99479",
+      "title": "VP Marketing (m/f/d) Go-to-Market | B2B | Brand",
+      "company": "Yoummday",
+      "location": "Munich",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/vp-marketing-go-to-market-b2b-brand-munich-99479",
+      "tags": [
+        "Strategy"
+      ],
+      "posted_at": "1798699216",
+      "description": "<p style=\"min-height:1.5em\">Yoummday = You Made My Day! <br />Never heard of it? That's about to change, thanks to you.<br /><br />As <strong>VP Marketing (m/f/d) Go-to-Market | B2B | Brand</strong> at our <strong>headquarters in Munich</strong>, you own the go-to-market</p><p style=\"min-height:1.5e",
+      "match_score": 15
+    },
+    {
+      "id": "arbeitnow-senior-cloud-security-engineer-azure-munich-44437",
+      "title": "(Senior) Cloud Security Engineer \u2013 Azure (m/w/d)",
+      "company": "Yoummday",
+      "location": "Munich",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-cloud-security-engineer-azure-munich-44437",
+      "tags": [
+        "Finance & Legal"
+      ],
+      "posted_at": "1798699216",
+      "description": "<h2><strong>Your Mission</strong></h2><p style=\"min-height:1.5em\">Do you want to do more than just write security concepts - and put your decisions into practice directly? Do you see cloud security not as a compliance checklist, but as the combination of threat modeling, Infrastructure as Code, and ",
+      "match_score": 15
+    },
+    {
+      "id": "arbeitnow-senior-talent-partner-tech-product-hamburg-266528",
+      "title": "Senior Talent Partner - Tech & Product (f/m/d)",
+      "company": "Applike Group",
+      "location": "Hamburg",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/applike-group/senior-talent-partner-tech-product-hamburg-266528",
+      "tags": [
+        "applike group"
+      ],
+      "posted_at": "1798699215",
+      "description": "<p style=\"min-height:1.5em\">At Adjoe Group, we don\u2019t just \"fill roles\"; we engineer the future of our high-growth business. As a Senior Tech TA Partner, your mission is to act as a talent engineer for our fastest-growing company, adjoe. You will navigate the landscape to find the best go-to-market t",
+      "match_score": 15
+    },
+    {
+      "id": "arbeitnow-praktikantin-brand-product-marketing-berlin-319089",
+      "title": "Praktikant*in Brand & Product Marketing (m/w/d)",
+      "company": "Amperecloud GmbH",
+      "location": "Berlin , Berlin, Germany",
+      "source": "Arbeitnow",
+      "is_remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089",
+      "tags": [
+        "Marketing"
+      ],
+      "posted_at": "1798698702",
+      "description": "<p>Das Betriebssystem f\u00fcr die erneuerbaren Energien zu entwickeln, um nahtlose und effiziente Workflows zu gew\u00e4hrleisten, das ist unsere Mission. Unsere Mission ist systemrelevant. Sie maximiert die Performance der Erneuerbaren und somit deren Wirtschaftlichkeit. Unser gro\u00dfes Ziel dabei: eine Welt, ",
+      "match_score": 15
     },
     {
       "id": "arbeitnow-founding-robotics-engineer-navigation-autonomy-munich-205767",
@@ -1532,66 +1568,6 @@
       ],
       "posted_at": "1798678835",
       "description": "<p>Mehlix GmbH, K\u00f6ln</p><p>1.000 \u20ac/Monat</p><p>Praktikum, befristet</p><h2>\u00dcber die Mehlix GmbH</h2><p>Bei der Mehlix GmbH in K\u00f6ln gestalten wir die Zukunft des Social Media Marketings und suchen drei engagierte YouTube Praktikanten (m/w/d) in Vollzeit mit 40 Wochenstunden.</p><h2>Ihre Aufgaben</h2>",
-      "match_score": 15
-    },
-    {
-      "id": "arbeitnow-platform-quality-engineer-all-genders-berlin-87899",
-      "title": "Platform Quality Engineer (all genders)",
-      "company": "JustPlay GmbH",
-      "location": "Berlin (Hybrid)",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
-      "tags": [
-        "Engineering"
-      ],
-      "posted_at": "1798677613",
-      "description": "<p style=\"min-height:1.5em\">We are looking for a <strong>Platform Quality Engineer</strong> at JustPlay. As a Quality Engineer on the Platform side, you'll own quality engineering for our core app, which runs our games, live operations, and player rewards. You'll work closely with product managers, ",
-      "match_score": 15
-    },
-    {
-      "id": "arbeitnow-founders-associate-initiative-application-all-genders-berlin-456968",
-      "title": "Founders Associate - Initiative Application (all genders)",
-      "company": "JustPlay GmbH",
-      "location": "Berlin (Hybrid)",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/founders-associate-initiative-application-all-genders-berlin-456968",
-      "tags": [
-        "Growth"
-      ],
-      "posted_at": "1798677613",
-      "description": "<p style=\"min-height:1.5em\">JustPlay is looking for an experienced and business-oriented <strong>Founders Associate - Engagement Innovation</strong> to help us make JustPlay app ecosystem dramatically more fun, exciting and engaging.</p><p style=\"min-height:1.5em\">You'll work directly with our found",
-      "match_score": 15
-    },
-    {
-      "id": "arbeitnow-integration-specialist-electronic-data-interchange-edi-dusseldorf-209246",
-      "title": "Integration Specialist \u2013 Electronic Data Interchange (EDI)",
-      "company": "Intersnack IT KG",
-      "location": "D\u00fcsseldorf, Nordrhein-Westfalen, Germany",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/integration-specialist-electronic-data-interchange-edi-dusseldorf-209246",
-      "tags": [
-        "IT Applications & Business Solutions"
-      ],
-      "posted_at": "1798677093",
-      "description": "<h4><strong><span style=\"color:#121317\">We Want You to Grow With Us</span></strong><span style=\"color:#121317\">&nbsp;</span></h4><p class=\"Paragraph SCXW72603986 BCX8\"><span style=\"color:#121317\">We are strengthening our EDI integration capabilities at Intersnack IT. As our next Integration Speciali",
-      "match_score": 15
-    },
-    {
-      "id": "arbeitnow-forward-deployed-hardware-engineer-munich-12062",
-      "title": "Forward Deployed Hardware Engineer",
-      "company": "Furo",
-      "location": "M\u00fcnchen",
-      "source": "Arbeitnow",
-      "is_remote": false,
-      "url": "https://www.arbeitnow.com/jobs/companies/furo/forward-deployed-hardware-engineer-munich-12062",
-      "tags": [
-        "Engineering"
-      ],
-      "posted_at": "1798666811",
-      "description": "<p style=\"min-height:1.5em\">Our software decides every 15 minutes what a battery should do. You own the layer that makes it happen: our EMS, the interface between our optimizer and every battery we connect. Whether we build our own EMS or integrate existing ones is a call you'll help us make.</p><ul",
       "match_score": 15
     }
   ],
