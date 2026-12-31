@@ -1,27 +1,46 @@
 {
+  "experience_years": 10,
+  "prefer_global_remote": true,
   "target_roles": [
     "Engineering Manager",
     "Technical Lead",
+    "Tech Lead",
     "Frontend Architect",
     "Staff Frontend Engineer",
+    "Staff Engineer",
+    "Principal Engineer",
     "AI Engineering Lead",
-    "Principal Engineer"
+    "Head of Engineering",
+    "AI Architect"
   ],
   "skills": [
     "React",
     "TypeScript",
     "Next.js",
     "Microfrontends",
+    "Module Federation",
     "Monorepo",
+    "Nx",
     "AI Agents",
     "MCP",
     "GenAI",
+    "LLM",
+    "Vertex",
+    "Gemini",
     "Node.js",
+    ".NET",
+    "GCP",
+    "AWS",
+    "CI/CD",
     "Frontend"
   ],
   "locations": [
-    "India",
     "Remote",
+    "Worldwide",
+    "Global",
+    "Anywhere",
+    "Work from Home",
+    "India",
     "Bangalore",
     "Bengaluru",
     "Mumbai",
@@ -32,8 +51,11 @@
   ],
   "exclude_keywords": [
     "Intern",
+    "Internship",
     "Junior",
     "Fresher",
-    "0-1 years"
+    "0-1 years",
+    "1-2 years",
+    "Entry Level"
   ]
 }

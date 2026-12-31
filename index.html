@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anulesh's Career & Job Dashboard</title>
+  <title>Anulesh's Career Command Center</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --surface-2: #334155;
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1f2937;
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #3b82f6;
       --accent-hover: #2563eb;
       --green: #10b981;
       --amber: #f59e0b;
-      --border: #334155;
+      --purple: #a855f7;
+      --border: #1e293b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -38,15 +39,15 @@
     }
     .brand h1 { font-size: 1.2rem; font-weight: 700; }
     .brand p { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
-    nav { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    nav { display: flex; gap: 0.45rem; flex-wrap: wrap; }
     .tab-btn {
       background: transparent;
       color: var(--muted);
       border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
+      padding: 0.45rem 0.85rem;
       border-radius: 8px;
       cursor: pointer;
-      font-size: 0.875rem;
+      font-size: 0.84rem;
       font-weight: 500;
     }
     .tab-btn.active {
@@ -56,47 +57,68 @@
     }
     main {
       flex: 1;
-      max-width: 1100px;
+      max-width: 1200px;
       width: 100%;
       margin: 0 auto;
-      padding: 1.5rem;
+      padding: 1.25rem 1.5rem;
     }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 0.75rem;
       margin-bottom: 1.25rem;
     }
-    input, select {
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+    }
+    .kpi .label { font-size: 0.75rem; color: var(--muted); }
+    .kpi .val { font-size: 1.4rem; font-weight: 700; margin-top: 0.2rem; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      align-items: center;
+    }
+    input, select, textarea {
       background: var(--surface);
       color: var(--text);
       border: 1px solid var(--border);
-      padding: 0.55rem 0.85rem;
+      padding: 0.52rem 0.8rem;
       border-radius: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+      font-family: inherit;
     }
     input[type="text"] { flex: 1; min-width: 220px; }
-    .stats {
+    label.toggle {
       display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.25rem;
+      align-items: center;
+      gap: 0.4rem;
       font-size: 0.85rem;
-      color: var(--muted);
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      cursor: pointer;
     }
+    .stats { font-size: 0.83rem; color: var(--muted); margin-bottom: 1rem; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
       gap: 1rem;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.1rem;
+      padding: 1.05rem;
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
+      gap: 0.6rem;
     }
     .card-top {
       display: flex;
@@ -104,23 +126,24 @@
       align-items: flex-start;
       gap: 0.5rem;
     }
-    .card h2 { font-size: 1rem; font-weight: 600; line-height: 1.3; }
-    .score {
-      background: rgba(16, 185, 129, 0.15);
-      color: var(--green);
+    .card h2 { font-size: 0.98rem; font-weight: 600; line-height: 1.35; }
+    .badges { display: flex; gap: 0.35rem; flex-shrink: 0; }
+    .badge {
       font-weight: 700;
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       padding: 0.2rem 0.5rem;
       border-radius: 999px;
       white-space: nowrap;
     }
-    .meta { font-size: 0.82rem; color: var(--muted); }
+    .badge-score { background: rgba(16, 185, 129, 0.15); color: var(--green); }
+    .badge-remote { background: rgba(168, 85, 247, 0.18); color: var(--purple); }
+    .meta { font-size: 0.8rem; color: var(--muted); }
     .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
     .tag {
       background: var(--surface-2);
       color: var(--text);
       font-size: 0.72rem;
-      padding: 0.18rem 0.5rem;
+      padding: 0.16rem 0.48rem;
       border-radius: 6px;
     }
     .actions {
@@ -129,16 +152,17 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.4rem;
+      flex-wrap: wrap;
     }
     .btn {
       display: inline-block;
-      padding: 0.4rem 0.8rem;
+      padding: 0.38rem 0.75rem;
       background: var(--accent);
       color: #fff;
       text-decoration: none;
       border-radius: 6px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 500;
       border: none;
       cursor: pointer;
@@ -149,62 +173,105 @@
       border: 1px solid var(--border);
       color: var(--muted);
     }
-    .btn-ghost.saved { color: var(--amber); border-color: var(--amber); }
-    .btn-ghost.applied { color: var(--green); border-color: var(--green); }
+    .btn-ghost.active-potential { color: var(--amber); border-color: var(--amber); }
+    .btn-ghost.active-applying { color: var(--accent); border-color: var(--accent); }
+    .btn-ghost.active-applied { color: var(--green); border-color: var(--green); }
+    .btn-ghost.active-interviewing { color: var(--purple); border-color: var(--purple); }
     .hidden { display: none !important; }
     iframe {
       width: 100%;
-      height: 78vh;
+      height: 76vh;
       border: 1px solid var(--border);
       border-radius: 10px;
       background: #fff;
     }
-    .pref-box {
+    .panel {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
     }
-    .pref-box h3 { font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .panel h3 { font-size: 0.95rem; margin-bottom: 0.65rem; }
+    .form-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .note-input { width: 100%; margin-top: 0.4rem; font-size: 0.8rem; padding: 0.4rem 0.6rem; }
   </style>
 </head>
 <body>
   <header>
     <div class="brand">
-      <h1>Anulesh's Career Dashboard</h1>
-      <p>Daily personalized job feed • AI &amp; Engineering Leadership • Resume</p>
+      <h1>Anulesh's Career Command Center</h1>
+      <p>Global Remote First • EM / Tech Lead / AI &amp; MCP • Daily Automated Feed</p>
     </div>
     <nav>
       <button class="tab-btn active" data-tab="feed">Daily Jobs</button>
-      <button class="tab-btn" data-tab="saved">Saved &amp; Applied</button>
+      <button class="tab-btn" data-tab="potential">Potential</button>
+      <button class="tab-btn" data-tab="pipeline">Applying &amp; Pipeline</button>
+      <button class="tab-btn" data-tab="invites">NVites &amp; Invites</button>
+      <button class="tab-btn" data-tab="convos">Conversations</button>
       <button class="tab-btn" data-tab="resume">My Resume</button>
       <button class="tab-btn" data-tab="prefs">Preferences</button>
     </nav>
   </header>
 
   <main>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="label">Daily Jobs</div><div class="val" id="kpiTotal">0</div></div>
+      <div class="kpi"><div class="label">Global Remote</div><div class="val" id="kpiRemote">0</div></div>
+      <div class="kpi"><div class="label">Potential (65%+)</div><div class="val" id="kpiPotential">0</div></div>
+      <div class="kpi"><div class="label">Applying / Applied</div><div class="val" id="kpiPipeline">0</div></div>
+      <div class="kpi"><div class="label">Invites &amp; Chats</div><div class="val" id="kpiChats">0</div></div>
+    </div>
+
     <section id="tab-feed">
       <div class="controls">
-        <input type="text" id="search" placeholder="Search role, company, skill..." />
-        <select id="sourceFilter">
-          <option value="all">All Sources</option>
-        </select>
+        <input type="text" id="search" placeholder="Search role, company, AI, MCP, React..." />
+        <label class="toggle"><input type="checkbox" id="remoteOnly" checked /> Global Remote First / Only</label>
+        <select id="sourceFilter"><option value="all">All Sources</option></select>
         <select id="minScore">
           <option value="0">Any Match</option>
-          <option value="50" selected>50%+ Match</option>
-          <option value="70">70%+ Match</option>
+          <option value="45" selected>45%+ Match</option>
+          <option value="65">65%+ Match</option>
         </select>
       </div>
       <div class="stats" id="stats">Loading jobs...</div>
       <div class="grid" id="jobGrid"></div>
     </section>
 
-    <section id="tab-saved" class="hidden">
-      <div class="stats" id="savedStats"></div>
-      <div class="grid" id="savedGrid"></div>
+    <section id="tab-potential" class="hidden">
+      <div class="stats" id="potentialStats"></div>
+      <div class="grid" id="potentialGrid"></div>
+    </section>
+
+    <section id="tab-pipeline" class="hidden">
+      <div class="stats" id="pipelineStats"></div>
+      <div class="grid" id="pipelineGrid"></div>
+    </section>
+
+    <section id="tab-invites" class="hidden">
+      <div class="panel">
+        <h3>Add Recruiter Invite / NVite</h3>
+        <div class="form-row">
+          <input type="text" id="invCompany" placeholder="Company / Recruiter" />
+          <input type="text" id="invRole" placeholder="Role (e.g. Engineering Manager - AI)" />
+          <input type="text" id="invLink" placeholder="Naukri / LinkedIn Link (optional)" />
+          <button class="btn" onclick="addCustomInvite()">+ Add Invite</button>
+        </div>
+      </div>
+      <div class="grid" id="invitesGrid"></div>
+    </section>
+
+    <section id="tab-convos" class="hidden">
+      <div class="panel">
+        <h3>Log Recruiter Conversation</h3>
+        <div class="form-row">
+          <input type="text" id="convoRecruiter" placeholder="Recruiter &amp; Company" />
+          <input type="text" id="convoSubject" placeholder="Role / Topic" />
+          <input type="text" id="convoSnippet" placeholder="Next step / summary" />
+          <button class="btn" onclick="addCustomConvo()">+ Log Chat</button>
+        </div>
+      </div>
+      <div class="grid" id="convosGrid"></div>
     </section>
 
     <section id="tab-resume" class="hidden">
@@ -216,63 +283,109 @@
     </section>
 
     <section id="tab-prefs" class="hidden">
-      <div class="pref-box">
-        <div>
-          <h3>Target Roles</h3>
-          <p class="meta" id="prefRoles"></p>
-        </div>
-        <div>
-          <h3>Core Skills</h3>
-          <p class="meta" id="prefSkills"></p>
-        </div>
-        <div>
-          <h3>Preferred Locations</h3>
-          <p class="meta" id="prefLocations"></p>
-        </div>
-        <p class="meta">Edit <code>data/preferences.json</code> in the repo to update daily matching &amp; scoring.</p>
+      <div class="panel">
+        <h3>Target Roles</h3>
+        <p class="meta" id="prefRoles"></p>
+      </div>
+      <div class="panel">
+        <h3>Core Skills &amp; AI Stack</h3>
+        <p class="meta" id="prefSkills"></p>
+      </div>
+      <div class="panel">
+        <h3>Preferred Locations (Global Remote First)</h3>
+        <p class="meta" id="prefLocations"></p>
       </div>
     </section>
   </main>
 
   <script>
-    const STORAGE_KEY = "my_owl_job_status_v1";
+    const STATUS_KEY = "my_owl_job_status_v2";
+    const NOTES_KEY = "my_owl_job_notes_v1";
+    const INVITES_KEY = "my_owl_custom_invites_v1";
+    const CONVOS_KEY = "my_owl_custom_convos_v1";
+
     let allJobs = [];
-    let statusMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+    let fetchedInvites = [];
+    let fetchedConvos = [];
+    let statusMap = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
+    let notesMap = JSON.parse(localStorage.getItem(NOTES_KEY) || "{}");
+    let customInvites = JSON.parse(localStorage.getItem(INVITES_KEY) || "[]");
+    let customConvos = JSON.parse(localStorage.getItem(CONVOS_KEY) || "[]");
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
-        ["feed", "saved", "resume", "prefs"].forEach(t => {
+        ["feed", "potential", "pipeline", "invites", "convos", "resume", "prefs"].forEach(t => {
           document.getElementById("tab-" + t).classList.toggle("hidden", t !== btn.dataset.tab);
         });
-        if (btn.dataset.tab === "saved") renderSaved();
+        renderAll();
       });
     });
 
     function setStatus(id, status) {
       if (statusMap[id] === status) delete statusMap[id];
       else statusMap[id] = status;
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(statusMap));
-      renderFeed();
-      renderSaved();
+      localStorage.setItem(STATUS_KEY, JSON.stringify(statusMap));
+      renderAll();
     }
 
-    function jobCard(job) {
+    function saveNote(id, val) {
+      notesMap[id] = val;
+      localStorage.setItem(NOTES_KEY, JSON.stringify(notesMap));
+    }
+
+    function addCustomInvite() {
+      const company = document.getElementById("invCompany").value.trim();
+      const role = document.getElementById("invRole").value.trim();
+      const url = document.getElementById("invLink").value.trim() || "#";
+      if (!company || !role) return;
+      customInvites.unshift({ id: "inv-" + Date.now(), company, role, url, source: "Manual" });
+      localStorage.setItem(INVITES_KEY, JSON.stringify(customInvites));
+      document.getElementById("invCompany").value = "";
+      document.getElementById("invRole").value = "";
+      document.getElementById("invLink").value = "";
+      renderAll();
+    }
+
+    function addCustomConvo() {
+      const recruiter = document.getElementById("convoRecruiter").value.trim();
+      const subject = document.getElementById("convoSubject").value.trim();
+      const snippet = document.getElementById("convoSnippet").value.trim();
+      if (!recruiter || !subject) return;
+      customConvos.unshift({ id: "convo-" + Date.now(), recruiter, subject, snippet, source: "Manual", url: "#" });
+      localStorage.setItem(CONVOS_KEY, JSON.stringify(customConvos));
+      document.getElementById("convoRecruiter").value = "";
+      document.getElementById("convoSubject").value = "";
+      document.getElementById("convoSnippet").value = "";
+      renderAll();
+    }
+
+    function jobCard(job, showNotes = false) {
       const st = statusMap[job.id] || "";
       const tags = (job.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+      const remoteBadge = job.is_remote ? `<span class="badge badge-remote">Global Remote</span>` : "";
+      const noteBox = showNotes
+        ? `<input class="note-input" type="text" placeholder="Add follow-up note..." value="${(notesMap[job.id] || "").replace(/"/g, "&quot;")}" onchange="saveNote('${job.id}', this.value)" />`
+        : "";
       return `
         <article class="card">
           <div class="card-top">
             <h2>${job.title}</h2>
-            <span class="score">${job.match_score || 0}% match</span>
+            <div class="badges">
+              ${remoteBadge}
+              <span class="badge badge-score">${job.match_score || 0}%</span>
+            </div>
           </div>
           <div class="meta">${job.company} • ${job.location} • <strong>${job.source}</strong></div>
           <div class="tags">${tags}</div>
+          ${noteBox}
           <div class="actions">
-            <div style="display:flex;gap:0.4rem;">
-              <button class="btn btn-ghost ${st === 'saved' ? 'saved' : ''}" onclick="setStatus('${job.id}','saved')">${st === 'saved' ? 'Saved' : 'Save'}</button>
-              <button class="btn btn-ghost ${st === 'applied' ? 'applied' : ''}" onclick="setStatus('${job.id}','applied')">${st === 'applied' ? 'Applied' : 'Mark Applied'}</button>
+            <div style="display:flex;gap:0.35rem;flex-wrap:wrap;">
+              <button class="btn btn-ghost ${st === 'potential' ? 'active-potential' : ''}" onclick="setStatus('${job.id}','potential')">Potential</button>
+              <button class="btn btn-ghost ${st === 'applying' ? 'active-applying' : ''}" onclick="setStatus('${job.id}','applying')">Applying</button>
+              <button class="btn btn-ghost ${st === 'applied' ? 'active-applied' : ''}" onclick="setStatus('${job.id}','applied')">Applied</button>
+              <button class="btn btn-ghost ${st === 'interviewing' ? 'active-interviewing' : ''}" onclick="setStatus('${job.id}','interviewing')">Interview</button>
             </div>
             <a class="btn" href="${job.url}" target="_blank" rel="noopener">Apply ↗</a>
           </div>
@@ -280,12 +393,22 @@
       `;
     }
 
+    function renderKPIs() {
+      document.getElementById("kpiTotal").textContent = allJobs.length;
+      document.getElementById("kpiRemote").textContent = allJobs.filter(j => j.is_remote).length;
+      document.getElementById("kpiPotential").textContent = allJobs.filter(j => (j.match_score || 0) >= 65 || statusMap[j.id] === "potential").length;
+      document.getElementById("kpiPipeline").textContent = allJobs.filter(j => ["applying", "applied", "interviewing"].includes(statusMap[j.id])).length;
+      document.getElementById("kpiChats").textContent = fetchedInvites.length + customInvites.length + fetchedConvos.length + customConvos.length;
+    }
+
     function renderFeed() {
       const q = document.getElementById("search").value.toLowerCase();
       const src = document.getElementById("sourceFilter").value;
       const minScore = Number(document.getElementById("minScore").value);
+      const remoteOnly = document.getElementById("remoteOnly").checked;
 
       const filtered = allJobs.filter(j => {
+        if (remoteOnly && !j.is_remote) return false;
         if ((j.match_score || 0) < minScore) return false;
         if (src !== "all" && j.source !== src) return false;
         if (q) {
@@ -295,18 +418,72 @@
         return true;
       });
 
-      document.getElementById("stats").textContent = `Showing ${filtered.length} of ${allJobs.length} jobs`;
+      document.getElementById("stats").textContent = `Showing ${filtered.length} of ${allJobs.length} jobs (sorted Global Remote first)`;
       document.getElementById("jobGrid").innerHTML = filtered.length
-        ? filtered.map(jobCard).join("")
-        : `<p class="meta">No matching jobs found. Try lowering the match filter.</p>`;
+        ? filtered.map(j => jobCard(j, false)).join("")
+        : `<p class="meta">No matching jobs found. Try unchecking Remote Only or lowering the match filter.</p>`;
     }
 
-    function renderSaved() {
-      const saved = allJobs.filter(j => statusMap[j.id]);
-      document.getElementById("savedStats").textContent = `${saved.length} saved or applied jobs`;
-      document.getElementById("savedGrid").innerHTML = saved.length
-        ? saved.map(jobCard).join("")
-        : `<p class="meta">No saved or applied jobs yet.</p>`;
+    function renderPotential() {
+      const list = allJobs.filter(j => (j.match_score || 0) >= 65 || statusMap[j.id] === "potential");
+      document.getElementById("potentialStats").textContent = `${list.length} high-match (65%+) or starred potential jobs`;
+      document.getElementById("potentialGrid").innerHTML = list.length
+        ? list.map(j => jobCard(j, true)).join("")
+        : `<p class="meta">No potential jobs yet.</p>`;
+    }
+
+    function renderPipeline() {
+      const list = allJobs.filter(j => ["applying", "applied", "interviewing"].includes(statusMap[j.id]));
+      document.getElementById("pipelineStats").textContent = `${list.length} jobs in your Applying / Applied / Interview pipeline`;
+      document.getElementById("pipelineGrid").innerHTML = list.length
+        ? list.map(j => jobCard(j, true)).join("")
+        : `<p class="meta">Mark any job as Applying, Applied, or Interview to track it here.</p>`;
+    }
+
+    function renderInvites() {
+      const list = [...fetchedInvites, ...customInvites];
+      document.getElementById("invitesGrid").innerHTML = list.length
+        ? list.map(i => `
+          <article class="card">
+            <div class="card-top">
+              <h2>${i.role || i.subject || "Recruiter Invite"}</h2>
+              <span class="badge badge-remote">${i.source || "Invite"}</span>
+            </div>
+            <div class="meta">${i.company || i.recruiter || ""}</div>
+            <div class="actions">
+              <a class="btn" href="${i.url || '#'}" target="_blank" rel="noopener">View Invite ↗</a>
+            </div>
+          </article>
+        `).join("")
+        : `<p class="meta">No recruiter invites yet. Add one above or connect Naukri NVites.</p>`;
+    }
+
+    function renderConvos() {
+      const list = [...fetchedConvos, ...customConvos];
+      document.getElementById("convosGrid").innerHTML = list.length
+        ? list.map(c => `
+          <article class="card">
+            <div class="card-top">
+              <h2>${c.subject || "Conversation"}</h2>
+              <span class="badge badge-score">${c.source || "Chat"}</span>
+            </div>
+            <div class="meta">${c.recruiter || "Recruiter"}</div>
+            <p class="meta">${c.snippet || ""}</p>
+            <div class="actions">
+              <a class="btn" href="${c.url || '#'}" target="_blank" rel="noopener">Open Chat ↗</a>
+            </div>
+          </article>
+        `).join("")
+        : `<p class="meta">No conversations logged yet. Add one above to track recruiter follow-ups.</p>`;
+    }
+
+    function renderAll() {
+      renderKPIs();
+      renderFeed();
+      renderPotential();
+      renderPipeline();
+      renderInvites();
+      renderConvos();
     }
 
     async function init() {
@@ -317,7 +494,10 @@
         ]);
         const jobsData = await jobsRes.json();
         const prefsData = await prefsRes.json();
+
         allJobs = jobsData.jobs || [];
+        fetchedInvites = jobsData.invites || [];
+        fetchedConvos = jobsData.conversations || [];
 
         const sources = [...new Set(allJobs.map(j => j.source))];
         const sel = document.getElementById("sourceFilter");
@@ -332,13 +512,13 @@
         document.getElementById("prefSkills").textContent = (prefsData.skills || []).join(", ");
         document.getElementById("prefLocations").textContent = (prefsData.locations || []).join(", ");
 
-        renderFeed();
+        renderAll();
       } catch (e) {
-        document.getElementById("stats").textContent = "Failed to load jobs.json";
+        document.getElementById("stats").textContent = "Failed to load data/jobs.json";
       }
     }
 
-    ["search", "sourceFilter", "minScore"].forEach(id => {
+    ["search", "sourceFilter", "minScore", "remoteOnly"].forEach(id => {
       document.getElementById(id).addEventListener("input", renderFeed);
       document.getElementById(id).addEventListener("change", renderFeed);
     });
