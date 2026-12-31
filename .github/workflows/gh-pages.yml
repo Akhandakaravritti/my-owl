@@ -28,7 +28,16 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install chromium
+
       - name: Fetch daily jobs
+        env:
+          NAUKRI_COOKIE: ${{ secrets.NAUKRI_COOKIE }}
+          NAUKRI_EMAIL: ${{ secrets.NAUKRI_EMAIL }}
+          NAUKRI_PASSWORD: ${{ secrets.NAUKRI_PASSWORD }}
         run: python3 scripts/fetch_jobs.py
 
       - name: Install Tectonic

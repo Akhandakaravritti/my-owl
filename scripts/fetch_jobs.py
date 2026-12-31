@@ -6,10 +6,14 @@ and writes data/jobs.json.
 """
 
 import json
+import os
+import urllib.parse
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
+
+from fetch_naukri_playwright import fetch_naukri_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 PREFS_PATH = ROOT / "data" / "preferences.json"
@@ -100,9 +104,68 @@ def fetch_arbeitnow(limit: int = 40) -> list[dict]:
     return jobs
 
 
+def fetch_naukri(prefs: dict, limit: int = 30) -> list[dict]:
+    keywords = ", ".join(prefs.get("target_roles", ["Engineering Manager", "Technical Lead"])[:3])
+    params = urllib.parse.urlencode({
+        "noOfResults": limit,
+        "urlType": "search_by_keyword",
+        "searchType": "adv",
+        "keyword": keywords,
+        "pageNo": 1,
+        "k": keywords,
+        "seoKey": "engineering-manager-jobs",
+        "src": "jobsearchDesk",
+    })
+    url = f"https://www.naukri.com/jobapi/v3/search?{params}"
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "appid": "109",
+        "systemid": "109",
+        "Accept": "application/json",
+        "Referer": "https://www.naukri.com/",
+    }
+    naukri_cookie = os.environ.get("NAUKRI_COOKIE", "").strip()
+    if naukri_cookie:
+        headers["Cookie"] = naukri_cookie
+    req = urllib.request.Request(url, headers=headers)
+    jobs = []
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+        for item in payload.get("jobDetails", [])[:limit]:
+            loc = ", ".join(
+                p.get("label", "")
+                for p in item.get("placeholders", [])
+                if p.get("type") == "location"
+            ) or "India"
+            tags = [t.strip() for t in (item.get("tagsAndSkills", "") or "").split(",") if t.strip()][:6]
+            jd_url = item.get("jdURL", "")
+            if jd_url and not jd_url.startswith("http"):
+                jd_url = f"https://www.naukri.com{jd_url}"
+            jobs.append({
+                "id": f"naukri-{item.get('jobId', '')}",
+                "title": item.get("title", ""),
+                "company": item.get("companyName", "Unknown"),
+                "location": loc,
+                "source": "Naukri",
+                "url": jd_url or "https://www.naukri.com",
+                "tags": tags,
+                "posted_at": str(item.get("createdDate", "")),
+                "description": (item.get("jobDescription", "") or "")[:300],
+            })
+    except Exception as e:
+        print(f"[warn] Naukri fetch failed: {e}")
+    return jobs
+
+
 def main() -> None:
     prefs = load_preferences()
-    raw_jobs = fetch_remoteok() + fetch_arbeitnow()
+    raw_jobs = (
+        fetch_naukri_playwright(prefs)
+        + fetch_naukri(prefs)
+        + fetch_remoteok()
+        + fetch_arbeitnow()
+    )
 
     scored = []
     for job in raw_jobs:
